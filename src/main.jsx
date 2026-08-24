@@ -172,7 +172,10 @@ function App() {
               <div className="portrait-ring ring-one"></div>
               <div className="portrait-ring ring-two"></div>
               <div className="portrait-card">
-                <img src="/profile.jpeg" alt="Kornu Yugandhar profile portrait" />
+                <img
+  src={`${import.meta.env.BASE_URL}profile.jpg`}
+  alt="Kornu Yugandhar profile portrait"
+/>
                 <div className="portrait-caption">
                   <span className="status-dot"></span>
                   <div><strong>Developer</strong><small>Java • React • AI/ML</small></div>
